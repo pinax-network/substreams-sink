@@ -16,8 +16,7 @@
 - [Subtreams sink project template Github repo](https://github.com/pinax-network/substreams-sink-template)
 
 ## Get Substreams API Key
-- https://app.pinax.network
-- https://app.streamingfast.io/
+- https://app.pinax.network/keys
 
 ## 🚀 Quick start
 
@@ -72,8 +71,7 @@ Options:
 
 ```env
 # Get Substreams API Key
-# https://app.pinax.network
-# https://app.streamingfast.io/
+# https://app.pinax.network/keys
 SUBSTREAMS_API_KEY=...
 SUBSTREAMS_ENDPOINT=https://eth.substreams.pinax.network:443
 
